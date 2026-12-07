@@ -1,1 +1,4 @@
-fastapi, uvicorn, httpx, pydantic
+fastapi
+uvicorn
+httpx
+pydantic
